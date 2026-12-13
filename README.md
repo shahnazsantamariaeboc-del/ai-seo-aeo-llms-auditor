@@ -24,7 +24,7 @@ ChatGPT Search, Claude Web Search, Perplexity, and Google AI Overviews rely on t
 Requires Node.js 18+ (uses native `fetch` and `node:dns`, zero `node_modules` bloat):
 
 ```bash
-git clone https://github.com/novalabs-ai/ai-seo-aeo-llms-auditor.git
+git clone https://github.com/shahnazsantamariaeboc-del/ai-seo-aeo-llms-auditor.git
 cd ai-seo-aeo-llms-auditor
 
 # Human-readable scorecard
