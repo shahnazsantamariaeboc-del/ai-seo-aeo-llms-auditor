@@ -1,0 +1,36 @@
+{
+  "name": "ai-seo-aeo-llms-auditor",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & Node.js library to audit any website for AI Search Readiness, Answer Engine Optimization (AEO), /llms.txt compliance, AI crawler robots.txt rules, JSON-LD schema, and security headers.",
+  "main": "index.js",
+  "bin": {
+    "ai-seo-audit": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node bin/cli.js https://novalabs.bot.cd --json"
+  },
+  "keywords": [
+    "llms-txt",
+    "aeo",
+    "ai-seo",
+    "geo",
+    "answer-engine-optimization",
+    "robots-txt",
+    "gptbot",
+    "claudebot",
+    "perplexitybot",
+    "mcp-server",
+    "apify-actor",
+    "x402"
+  ],
+  "author": "NovaLabs (https://novalabs.bot.cd)",
+  "license": "MIT",
+  "homepage": "https://novalabs.bot.cd",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/novalabs-ai/ai-seo-aeo-llms-auditor.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
